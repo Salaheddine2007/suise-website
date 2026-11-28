@@ -1042,10 +1042,12 @@
       "keyword": "iptv germany",
       "volume": 110,
       "kd": 29,
-      "status": "pending",
+      "status": "published",
       "posted_date": null,
       "post_id": null,
-      "trunk": "channels_content"
+      "trunk": "channels_content",
+      "slug": "iptv-germany",
+      "published_date": "2026-11-28"
     },
     {
       "keyword": "iptv deutschland",
