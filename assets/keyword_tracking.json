@@ -2874,10 +2874,12 @@
       "keyword": "iptv chaine portugaise",
       "volume": 30,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
+      "status": "published",
+      "posted_date": "2026-11-30",
       "post_id": null,
-      "trunk": "channels_content"
+      "trunk": "channels_content",
+      "slug": "iptv-chaine-portugaise",
+      "published_date": "2026-11-30"
     },
     {
       "keyword": "iptv champions league",
