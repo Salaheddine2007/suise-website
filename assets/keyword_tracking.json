@@ -733,19 +733,22 @@
       "keyword": "iptv porn",
       "volume": 170,
       "kd": 21,
-      "status": "pending",
+      "status": "skipped",
       "posted_date": null,
       "post_id": null,
-      "trunk": "general_iptv"
+      "trunk": "general_iptv",
+      "skip_reason": "adult-content-adjacent keyword; not appropriate for this site to target with an SEO post"
     },
     {
       "keyword": "iptv portail",
       "volume": 170,
       "kd": 25,
-      "status": "pending",
+      "status": "published",
       "posted_date": null,
       "post_id": null,
-      "trunk": "general_iptv"
+      "trunk": "general_iptv",
+      "slug": "iptv-portail",
+      "published_date": "2026-12-01"
     },
     {
       "keyword": "iptv italia",
