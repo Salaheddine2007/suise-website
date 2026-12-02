@@ -820,10 +820,12 @@
       "keyword": "iptv smarter pro",
       "volume": 170,
       "kd": 36,
-      "status": "pending",
+      "status": "published",
       "posted_date": null,
       "post_id": null,
-      "trunk": "general_iptv"
+      "trunk": "general_iptv",
+      "slug": "iptv-smarter-pro",
+      "published_date": "2026-12-02"
     },
     {
       "keyword": "iptv france",
