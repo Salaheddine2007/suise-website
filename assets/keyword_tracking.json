@@ -853,10 +853,12 @@
       "keyword": "gs iptv",
       "volume": 140,
       "kd": 9,
-      "status": "pending",
+      "status": "published",
       "posted_date": null,
       "post_id": null,
-      "trunk": "general_iptv"
+      "trunk": "general_iptv",
+      "slug": "gs-iptv",
+      "published_date": "2026-12-07"
     },
     {
       "keyword": "iptv ott",
