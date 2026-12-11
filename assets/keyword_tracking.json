@@ -88972,10 +88972,12 @@
       "keyword": "iptv avec sous titre",
       "volume": 0,
       "kd": 0,
-      "status": "pending",
+      "status": "published",
       "posted_date": null,
       "post_id": null,
-      "trunk": "general_iptv"
+      "trunk": "general_iptv",
+      "slug": "iptv-avec-sous-titre",
+      "published_date": "2026-12-11"
     },
     {
       "keyword": "iptv avenue de la gare 34",
