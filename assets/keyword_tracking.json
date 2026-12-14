@@ -1137,10 +1137,12 @@
       "keyword": "test iptv gratuit",
       "volume": 90,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
+      "status": "published",
+      "posted_date": "2026-12-14",
       "post_id": null,
-      "trunk": "reviews_comparisons"
+      "trunk": "reviews_comparisons",
+      "published_date": "2026-12-14",
+      "slug": "test-iptv-gratuit"
     },
     {
       "keyword": "iptv free trial",
