@@ -1230,6 +1230,13 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://iptvsuise.com/blog/installer-smart-iptv-sur-tcl/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
   <!-- /conditions/ and /confidentialite/ intentionally excluded: both carry
        <meta name="robots" content="noindex, follow">, so they should not be
        listed as indexable canonical URLs -->
