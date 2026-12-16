@@ -886,10 +886,10 @@
       "keyword": "ott iptv",
       "volume": 140,
       "kd": 16,
-      "status": "pending",
-      "posted_date": null,
-      "post_id": null,
-      "trunk": "general_iptv"
+      "status": "published",
+      "trunk": "general_iptv",
+      "slug": "ott-iptv",
+      "published_date": "2026-12-16"
     },
     {
       "keyword": "iptv 4k",
