@@ -1213,10 +1213,12 @@
       "keyword": "iptv sport",
       "volume": 90,
       "kd": 18,
-      "status": "pending",
+      "status": "published",
       "posted_date": null,
       "post_id": null,
-      "trunk": "channels_content"
+      "trunk": "channels_content",
+      "slug": "iptv-sport",
+      "published_date": "2026-12-16"
     },
     {
       "keyword": "iptv sports",

@@ -1248,6 +1248,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://iptvsuise.com/blog/iptv-sport/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 
   <!-- /conditions/ and /confidentialite/ intentionally excluded: both carry
        <meta name="robots" content="noindex, follow">, so they should not be
