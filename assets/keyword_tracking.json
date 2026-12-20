@@ -950,10 +950,12 @@
       "keyword": "iptv stream",
       "volume": 140,
       "kd": 30,
-      "status": "pending",
+      "status": "published",
       "posted_date": null,
       "post_id": null,
-      "trunk": "general_iptv"
+      "trunk": "general_iptv",
+      "slug": "iptv-stream",
+      "published_date": "2026-12-20"
     },
     {
       "keyword": "iptv testing",
