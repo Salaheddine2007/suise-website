@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr-CH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/assets/icons/icon-512.png">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<title>IPTV Ubuntu : comment regarder l'IPTV Suisse sous Linux (2026)</title>
+<meta name="description" content="iptv ubuntu : aucune application dédiée n'existe sous Linux, mais VLC, Kodi et un lecteur web permettent de profiter de votre abonnement IPTV Suisse. Guide complet.">
+<link rel="canonical" href="https://iptvsuise.com/blog/iptv-ubuntu/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="IPTV Ubuntu : comment regarder l'IPTV Suisse sous Linux">
+<meta property="og:description" content="VLC, Kodi ou lecteur web : les solutions concrètes pour regarder l'IPTV sous Ubuntu et Linux avec un abonnement IPTV Suisse.">
+<meta property="og:url" content="https://iptvsuise.com/blog/iptv-ubuntu/">
+<meta property="og:image" content="https://iptvsuise.com/blog/iptv-ubuntu/thumb.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="450">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Article",
+  "headline":"IPTV Ubuntu : comment regarder l'IPTV Suisse sous Linux",
+  "author":{"@type":"Organization","name":"IPTV Suisse","url":"https://iptvsuise.com/a-propos/"},
+  "publisher":{"@type":"Organization","name":"IPTV Suisse","logo":{"@type":"ImageObject","url":"https://iptvsuise.com/assets/icons/icon-512.png"}},
+  "datePublished":"2026-12-22",
+  "dateModified":"2026-12-22",
+  "image":"https://iptvsuise.com/blog/iptv-ubuntu/thumb.jpg",
+  "mainEntityOfPage":"https://iptvsuise.com/blog/iptv-ubuntu/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BreadcrumbList",
+  "itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Accueil","item":"https://iptvsuise.com/"},
+    {"@type":"ListItem","position":2,"name":"Blog","item":"https://iptvsuise.com/blog/"},
+    {"@type":"ListItem","position":3,"name":"IPTV Ubuntu","item":"https://iptvsuise.com/blog/iptv-ubuntu/"}
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="/" class="logo"><span class="flag"></span> IPTV Suisse</a>
+    <nav class="nav-links">
+      <a href="/">Accueil</a>
+      <a href="/#tarifs">Tarifs</a>
+      <a href="/blog/">Blog</a>
+      <a href="/faq/">FAQ</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a data-track="buy_click" href="https://wa.me/32497063717" target="_blank" rel="noopener" class="btn btn-primary">WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<article class="article">
+  <div class="meta">Appareils &middot; Publié le 22 décembre 2026 &middot; 11 min de lecture &middot; Rédigé par l'équipe IPTV Suisse</div>
+  <h1>IPTV Ubuntu : comment regarder l'IPTV Suisse sous Linux</h1>
+
+  <p>Contrairement à Windows ou macOS, Ubuntu et les autres distributions Linux ne bénéficient d'aucune application IPTV dédiée distribuée par les grands éditeurs du secteur : ni IPTV Smarters Pro, ni TiviMate, ni GSE Smart IPTV ne proposent de version native pour Linux. Pour autant, cela ne signifie pas qu'il est impossible de profiter d'un <strong>abonnement IPTV Suisse</strong> sur un poste Ubuntu — il existe plusieurs méthodes fiables, simplement moins packagées que sur les autres systèmes d'exploitation. Ce guide détaille les solutions concrètes (VLC, Kodi, lecteur web), leurs limites respectives, et les réglages spécifiques à Ubuntu qui font souvent la différence entre un flux qui fonctionne du premier coup et une après-midi perdue à chercher pourquoi l'image reste figée.</p>
+
+  <h2>Pourquoi il n'existe pas d'application IPTV native sous Ubuntu</h2>
+  <p>La plupart des applications IPTV grand public sont développées pour des écosystèmes fermés avec une boutique d'applications centralisée et un modèle de certification clair : App Store pour iOS, Play Store pour Android et Android TV, Microsoft Store pour Windows, ou encore les boutiques propriétaires de Samsung (Tizen) et LG (webOS). Linux, et Ubuntu en particulier, fonctionne différemment : la distribution logicielle y est fragmentée entre plusieurs formats de paquets (APT/.deb, Snap, Flatpak, AppImage), sans guichet unique équivalent, ce qui rend l'effort de certification et de maintenance d'une application IPTV propriétaire peu rentable pour la plupart des éditeurs. Résultat : aucune des applications habituellement recommandées dans notre <a class="inline-link" href="/blog/guide-iptv-suisse/">guide IPTV Suisse</a> ne propose de paquet Ubuntu officiel.</p>
+  <p>Cela ne pénalise toutefois pas réellement l'utilisateur Linux expérimenté : les lecteurs open source disponibles sous Ubuntu (VLC, Kodi) sont au moins aussi robustes techniquement que les applications IPTV propriétaires, à condition d'accepter de perdre certains conforts d'interface (EPG intégré sur étagère, gestion native des identifiants Xtream Codes) selon la solution choisie.</p>
+
+  <div class="callout">
+    <strong>À retenir :</strong> sous Ubuntu, ce n'est pas l'application qui manque, mais l'intégration clé en main. VLC et Kodi lisent parfaitement un flux <strong>iptv suisse</strong>, à condition de renseigner soi-même la playlist ou les identifiants.
+  </div>
+
+  <h2>Méthode 1 : VLC, la solution la plus simple</h2>
+  <p>VLC est préinstallé sur de nombreuses distributions Ubuntu, ou s'installe en une commande depuis les dépôts officiels (<code>sudo apt install vlc</code>), via Snap (<code>sudo snap install vlc</code>) ou via Flatpak sur Ubuntu Core et les variantes immuables. Les trois canaux de distribution fonctionnent, mais la version Snap est la plus à jour en continu sur Ubuntu récent — c'est celle recommandée par défaut sur les dernières versions de la distribution.</p>
+  <p>Pour lire un flux IPTV dans VLC : ouvrez <em>Média &gt; Ouvrir un flux réseau</em>, puis collez l'URL de votre playlist M3U ou l'URL de flux direct fournie par votre fournisseur. Pour une lecture plus confortable chaîne par chaîne, il est également possible de télécharger le fichier M3U et de l'ouvrir directement comme une playlist locale (<em>Média &gt; Ouvrir un fichier</em>), ce qui fait apparaître la liste des chaînes dans le panneau de lecture de VLC. Nous détaillons le fonctionnement du format M3U et ses alternatives dans notre article dédié à <a class="inline-link" href="/blog/m3u-iptv/">M3U et IPTV</a>, et le comparatif plus large des lecteurs disponibles dans notre article <a class="inline-link" href="/blog/iptv-vlc/">IPTV sur VLC</a>.</p>
+  <p>La limite principale de VLC reste l'absence de guide des programmes (EPG) et de catégorisation automatique des chaînes : chaque flux apparaît comme un fichier média isolé, sans la grille horaire ni les favoris qu'offre une application IPTV dédiée. Pour un usage ponctuel ou un poste secondaire, c'est rarement gênant ; pour un visionnage quotidien confortable, les deux méthodes suivantes sont préférables.</p>
+
+  <h2>Méthode 2 : Kodi et l'extension PVR IPTV Simple Client</h2>
+  <p>Kodi, le centre multimédia open source, s'installe sous Ubuntu via <code>sudo apt install kodi</code> ou via Snap. Il ne lit pas nativement un flux IPTV : il faut activer l'extension officielle <strong>PVR IPTV Simple Client</strong>, intégrée au dépôt d'extensions de Kodi, qui transforme un flux M3U ou des identifiants Xtream Codes en un véritable bouquet de télévision en direct avec guide des programmes. Notre article <a class="inline-link" href="/blog/kodi-iptv/">Kodi et IPTV</a> détaille l'activation pas à pas de cette extension et son paramétrage.</p>
+  <p>C'est aujourd'hui la solution la plus proche de l'expérience d'une application IPTV dédiée sous Linux : EPG affiché par chaîne, catégories de chaînes, et prise en charge du format Xtream Codes (serveur, port, nom d'utilisateur, mot de passe) en plus du simple fichier M3U — un fonctionnement que nous expliquons dans notre article dédié <a class="inline-link" href="/blog/xtream-iptv/">Xtream IPTV</a>. L'interface de Kodi, pensée pour une utilisation à la télécommande ou au clavier depuis le canapé, en fait également un bon choix pour transformer un ordinateur Ubuntu en salon (type mini-PC ou NUC) en véritable décodeur de salon.</p>
+
+  <h2>Méthode 3 : le lecteur web, pour un usage ponctuel</h2>
+  <p>Chromium et Firefox, les deux navigateurs les plus utilisés sous Ubuntu, peuvent dans certains cas lire directement un flux au format HLS sans installer de logiciel supplémentaire, à condition que le fournisseur propose un portail web ou que l'utilisateur dispose d'une page de lecture compatible (par exemple basée sur le projet libre hls.js). Nous couvrons en détail cette approche, ses limites techniques (absence de prise en charge HLS native en dehors de Safari, restrictions CORS, blocage de la lecture automatique) et les risques liés aux sites tiers se présentant comme des "lecteurs IPTV en ligne" dans notre article <a class="inline-link" href="/blog/iptv-web-player/">lecteur IPTV web</a>. Sous Ubuntu, cette méthode reste la plus adaptée à un test rapide ou à un usage occasionnel sur un poste de travail où l'installation d'un logiciel supplémentaire n'est pas souhaitée — jamais une solution de confort pour un visionnage quotidien.</p>
+
+  <h2>Les réglages spécifiques à Ubuntu à connaître</h2>
+
+  <h3>Codecs et paquets "restricted extras"</h3>
+  <p>Certaines installations Ubuntu minimales n'embarquent pas, par défaut, l'ensemble des codecs vidéo propriétaires nécessaires à la lecture de certains flux. Le paquet <code>ubuntu-restricted-extras</code>, installable via le Logiciel Ubuntu ou en ligne de commande, résout la plupart des problèmes de lecture liés aux codecs sur les installations les plus récentes. VLC, de son côté, embarque ses propres codecs et n'a généralement pas besoin de ce paquet complémentaire — un avantage net pour les utilisateurs souhaitant une installation la plus simple possible.</p>
+
+  <h3>Confinement Snap et Flatpak</h3>
+  <p>Les versions Snap et Flatpak de VLC et Kodi s'exécutent dans un bac à sable (sandbox) qui restreint par défaut l'accès au réseau local et à certains dossiers du système de fichiers. Si une playlist M3U locale ne s'ouvre pas ou qu'un flux refuse de se charger alors que l'URL est correcte, vérifiez les permissions accordées au paquet via <code>snap connections vlc</code> ou le panneau Flatseal pour les applications Flatpak. Dans la grande majorité des cas, un simple octroi de la permission réseau résout le problème.</p>
+
+  <h3>Décodage matériel (VAAPI/VDPAU)</h3>
+  <p>Sur un ordinateur équipé d'une carte graphique Intel ou AMD, activer le décodage matériel dans VLC (<em>Outils &gt; Préférences &gt; Entrée / Codecs &gt; Décodage matériel &gt; VAAPI ou VDPAU automatique</em>) réduit nettement la charge processeur, en particulier pour un flux en qualité 4K — un point que nous développons dans notre article sur <a class="inline-link" href="/blog/iptv-suisse-4k/">IPTV Suisse en 4K</a>. Sur les cartes graphiques Nvidia propriétaires, le décodage matériel via VDPAU est généralement disponible mais peut nécessiter l'installation du pilote propriétaire plutôt que du pilote open source Nouveau.</p>
+
+  <h3>Pare-feu local (UFW)</h3>
+  <p>Ubuntu embarque par défaut le pare-feu UFW, généralement inactif sur une installation de bureau standard. S'il a été activé manuellement, vérifiez qu'aucune règle sortante ne bloque le port utilisé par votre fournisseur IPTV (le plus souvent le port 80, 443 ou un port personnalisé communiqué à l'activation). Un flux qui fonctionne sur le réseau mobile du même appareil mais pas sur le réseau domestique pointe généralement vers ce type de blocage local plutôt que vers un problème côté fournisseur.</p>
+
+  <h2>Linux face à Windows et macOS : ce qui change concrètement</h2>
+  <p>Nos articles consacrés à <a class="inline-link" href="/blog/windows-iptv-player/">l'IPTV sur Windows</a> et à <a class="inline-link" href="/blog/mac-iptv/">l'IPTV sur Mac</a> couvrent des systèmes qui, eux non plus, ne disposent pas d'application IPTV officielle packagée dans un magasin centralisé — VLC et les applications tierces y restent la norme. La différence avec Ubuntu tient surtout à l'écosystème logiciel environnant : Windows et macOS bénéficient d'un plus grand nombre d'applications tierces portées spécifiquement pour ces plateformes (certaines versions de IPTV Smarters Player existent par exemple pour Windows), alors que l'offre reste, sous Linux, concentrée sur VLC et Kodi. Dans les trois cas, l'ordinateur reste avant tout un écran secondaire pratique (bureau, télétravail, chambre) plutôt que le poste principal de visionnage du foyer, généralement occupé par une Smart TV ou un boîtier Android dédié — voir notre <a class="inline-link" href="/blog/box-iptv-suisse/">guide des box IPTV en Suisse</a> pour cette option.</p>
+
+  <h2>Dépannage : que faire si le flux ne se lance pas ?</h2>
+  <p>Si l'image reste noire, se fige ou si le flux refuse de démarrer malgré une URL correctement renseignée, la méthode de diagnostic en trois niveaux détaillée dans notre article <a class="inline-link" href="/blog/probleme-iptv/">problèmes IPTV courants</a> s'applique de la même façon sous Ubuntu : réseau d'abord (test sur un autre appareil ou un autre réseau), puis application (redémarrage de VLC ou Kodi, vérification des permissions Snap/Flatpak évoquées plus haut), puis compte (identifiants ou URL de playlist expirés, à renouveler auprès du support). Un simple redémarrage de l'application résout une part importante des blocages ponctuels ; la procédure complète de réinitialisation, utile si le problème persiste, est décrite dans notre article <a class="inline-link" href="/blog/iptv-reset/">réinitialiser son IPTV</a>.</p>
+
+  <h2>Choisir un abonnement IPTV Suisse adapté à un usage Linux</h2>
+  <p>Le choix du système d'exploitation de votre ordinateur n'a aucune incidence sur le fonctionnement technique d'un <strong>abonnement iptv suisse</strong> : un flux M3U ou des identifiants Xtream Codes fonctionnent de façon identique, qu'ils soient lus sous Windows, macOS ou Ubuntu. Les critères de choix restent donc les mêmes que ceux détaillés dans notre guide du <a class="inline-link" href="/blog/abonnement-iptv-suisse/">meilleur abonnement IPTV Suisse</a> : stabilité du flux aux heures de forte audience, richesse réelle du catalogue de chaînes francophones et suisses, réactivité du support en cas de souci de configuration, et possibilité de tester une formule courte avant de s'engager sur la durée. Notre page <a class="inline-link" href="/#tarifs">Tarifs</a> détaille les formules disponibles selon le nombre d'appareils et la durée d'engagement souhaités.</p>
+  <p>Pour les lecteurs qui comparent plusieurs offres avant de se décider, notre article <a class="inline-link" href="/blog/meilleur-iptv-suisse/">meilleur IPTV Suisse</a> détaille une méthode de comparaison en quatre points, indépendante du système d'exploitation utilisé pour regarder le flux ensuite.</p>
+
+  <h2>Le cadre légal ne dépend pas du système d'exploitation</h2>
+  <p>Comme pour tout autre appareil, c'est l'origine et les droits de diffusion du contenu proposé par le fournisseur qui déterminent la légalité d'un service IPTV — jamais le logiciel de lecture utilisé pour l'afficher, que ce soit VLC, Kodi ou une application propriétaire. En Suisse, le cadre applicable relève notamment de la Loi fédérale sur le droit d'auteur, la régulation des télécommunications étant assurée par l'<a class="inline-link" href="https://www.bakom.admin.ch/" target="_blank" rel="noopener">Office fédéral de la communication (OFCOM)</a>. Privilégier un fournisseur transparent sur son fonctionnement reste le meilleur réflexe, quel que soit l'appareil ou le système utilisé pour regarder le flux — voir aussi notre article sur <a class="inline-link" href="/blog/iptv-legal-en-suisse/">la légalité de l'IPTV en Suisse</a>.</p>
+
+  <h2>Foire aux questions</h2>
+  <h3>Existe-t-il une application IPTV officielle pour Ubuntu ?</h3>
+  <p>Non, aucun des grands éditeurs d'applications IPTV (Smarters, TiviMate, GSE) ne propose de version Linux. VLC et Kodi, tous deux open source et activement maintenus, restent les deux solutions recommandées.</p>
+  <h3>VLC ou Kodi : lequel choisir sous Ubuntu ?</h3>
+  <p>VLC convient pour un usage ponctuel ou un test rapide d'une playlist. Kodi, via l'extension PVR IPTV Simple Client, offre une expérience plus proche d'une vraie application IPTV, avec guide des programmes et catégories de chaînes — à privilégier pour un usage quotidien.</p>
+  <h3>Faut-il installer VLC via APT, Snap ou Flatpak ?</h3>
+  <p>Les trois fonctionnent pour l'IPTV. La version Snap, mise à jour automatiquement, est recommandée par défaut sur les versions récentes d'Ubuntu ; la version APT reste une alternative valable si vous préférez éviter le confinement Snap.</p>
+  <h3>Pourquoi mon flux fonctionne-t-il sur mon téléphone mais pas sous Ubuntu ?</h3>
+  <p>Vérifiez en priorité les permissions réseau accordées à l'application (Snap/Flatpak) et l'absence de blocage par le pare-feu UFW. Si le problème persiste, consultez notre guide de <a class="inline-link" href="/blog/probleme-iptv/">dépannage IPTV</a> complet.</p>
+  <h3>Un abonnement IPTV Suisse fonctionne-t-il aussi bien sous Linux que sous Windows ?</h3>
+  <p>Oui : le flux lui-même (M3U ou Xtream Codes) est identique quel que soit le système d'exploitation. Seule l'application utilisée pour le lire change.</p>
+
+  <div class="cta-box">
+    <h3>Envie de tester votre abonnement IPTV Suisse sous Ubuntu ?</h3>
+    <p>Contactez-nous sur WhatsApp pour découvrir nos formules et recevoir vos identifiants (M3U ou Xtream Codes) compatibles VLC et Kodi. Détail complet des offres sur notre page <a class="inline-link" href="/tarifs/">Tarifs</a>.</p>
+    <a href="https://wa.me/32497063717" target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:16px">Contacter sur WhatsApp</a>
+  </div>
+
+  <p>Regarder l'IPTV sous Ubuntu demande un peu plus de configuration manuelle que sur Windows, macOS ou une Smart TV, mais le résultat — une fois VLC ou Kodi correctement paramétré — n'a rien à envier aux applications propriétaires. Pour l'essentiel des foyers, l'ordinateur Linux restera toutefois un écran d'appoint plutôt que le poste principal : pensez à consulter notre <a class="inline-link" href="/blog/">blog</a> pour les guides dédiés aux Smart TV, box Android et autres appareils de salon.</p>
+
+  <div class="callout" style="margin-top:40px">
+    <strong>À propos de cet article :</strong> rédigé et vérifié par l'équipe éditoriale IPTV Suisse, qui gère au quotidien l'activation et le support des abonnements. Une question sur cet article ? <a class="inline-link" href="/contact/">Contactez-nous</a>.
+  </div>
+</article>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="foot-logo"><span class="flag"></span> IPTV Suisse</div>
+        <p style="font-size:14px;max-width:280px">Abonnement IPTV premium pour la Suisse romande — sport, cinéma, séries et chaînes internationales.</p>
+      </div>
+      <div>
+        <p class="foot-heading">Liens utiles</p>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/#tarifs">Nos offres</a></li>
+          <li><a href="/forfaits-multi-ecrans/">Multi-écrans</a></li>
+          <li><a href="/iptv-suisse-romande/">IPTV Suisse Romande</a></li>
+          <li><a href="/faq/">FAQ</a></li>
+          <li><a href="/installation/">Installation</a></li>
+          <li><a href="/#catalogue">Chaînes</a></li>
+          <li><a href="/#comparatif">Comparatif</a></li>
+          <li><a href="/blog/">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-heading">Support</p>
+        <ul>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/a-propos/">À propos</a></li>
+          <li><a href="https://wa.me/32497063717" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-heading">Abonnements</p>
+        <ul>
+          <li><a href="/abonnement-iptv-12-mois/">IPTV 12 mois</a></li>
+          <li><a href="/abonnement-iptv-6-mois/">IPTV 6 mois</a></li>
+          <li><a href="/abonnement-iptv-3-mois/">IPTV 3 mois</a></li>
+          <li><a href="/forfaits-multi-ecrans/">Forfaits multi-écrans</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-heading">Mentions légales</p>
+        <ul>
+          <li><a href="/confidentialite/">Confidentialité</a></li>
+          <li><a href="/conditions/">Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 IPTV Suisse. Tous droits réservés.</span>
+      <span>Suisse romande — FR</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/32497063717" target="_blank" rel="noopener" class="wa-float" aria-label="WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.85.5 3.58 1.36 5.08L2 22l5.19-1.44a9.87 9.87 0 004.85 1.27h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.85 9.85 0 0012.04 2m0 1.8c2.19 0 4.25.85 5.8 2.41a8.14 8.14 0 012.4 5.8c0 4.52-3.68 8.2-8.21 8.2a8.2 8.2 0 01-4.17-1.14l-.3-.18-3.08.86.82-3-.2-.31a8.16 8.16 0 01-1.26-4.37c0-4.53 3.69-8.27 8.2-8.27M8.53 6.9c-.16 0-.43.06-.66.31-.22.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.79 4.32 3.8 2.14.84 2.57.67 3.04.63.46-.04 1.5-.61 1.71-1.2.21-.59.21-1.09.15-1.2-.07-.11-.24-.17-.5-.3-.26-.13-1.5-.75-1.74-.83-.23-.09-.4-.13-.57.13-.17.26-.65.83-.8 1-.15.17-.29.19-.55.06-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.53-1.44-1.79-.15-.26-.02-.4.11-.53.12-.12.26-.3.4-.46.13-.15.17-.26.26-.43.09-.17.04-.33-.02-.46-.06-.13-.57-1.42-.8-1.94-.2-.5-.42-.44-.57-.44h-.15" /></svg>
+</a>
+
+<script src="https://admin-hub.eddinesalah2007.workers.dev/track.js" data-site="iptvsuise"></script>
+</body>
+</html>
