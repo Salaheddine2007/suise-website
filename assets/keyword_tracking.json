@@ -1239,10 +1239,12 @@
       "keyword": "iptv legal",
       "volume": 90,
       "kd": 24,
-      "status": "pending",
-      "posted_date": null,
+      "status": "published",
+      "posted_date": "2026-12-27",
       "post_id": null,
-      "trunk": "legality"
+      "trunk": "legality",
+      "slug": "iptv-legal",
+      "published_date": "2026-12-27"
     },
     {
       "keyword": "balkan iptv",
