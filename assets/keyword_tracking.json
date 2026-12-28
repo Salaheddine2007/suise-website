@@ -990,10 +990,12 @@
       "keyword": "iptv serveur",
       "volume": 110,
       "kd": 12,
-      "status": "pending",
-      "posted_date": null,
+      "status": "published",
+      "posted_date": "2026-12-28",
       "post_id": null,
-      "trunk": "general_iptv"
+      "trunk": "general_iptv",
+      "slug": "iptv-serveur",
+      "published_date": "2026-12-28"
     },
     {
       "keyword": "iptv samsung",
