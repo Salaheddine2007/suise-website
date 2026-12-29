@@ -179121,10 +179121,12 @@
       "keyword": "recepteur iptv suisse",
       "volume": 0,
       "kd": 0,
-      "status": "pending",
+      "status": "published",
       "posted_date": null,
       "post_id": null,
-      "trunk": "devices_boxes"
+      "trunk": "devices_boxes",
+      "slug": "recepteur-iptv-suisse",
+      "published_date": "2026-12-29"
     },
     {
       "keyword": "recepteur iptv wifi",
