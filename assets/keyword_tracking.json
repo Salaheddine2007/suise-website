@@ -13075,10 +13075,12 @@
       "keyword": "iptv paypal",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
+      "status": "published",
       "posted_date": null,
       "post_id": null,
-      "trunk": "general_iptv"
+      "trunk": "general_iptv",
+      "slug": "iptv-paypal",
+      "published_date": "2026-12-30"
     },
     {
       "keyword": "iptv paysafecard",
