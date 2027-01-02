@@ -972,10 +972,12 @@
       "keyword": "iptv anbieter schweiz",
       "volume": 110,
       "kd": 8,
-      "status": "pending",
+      "status": "published",
       "posted_date": null,
       "post_id": null,
-      "trunk": "general_iptv"
+      "trunk": "general_iptv",
+      "slug": "iptv-anbieter-schweiz",
+      "published_date": "2027-01-02"
     },
     {
       "keyword": "iptv svizzera",
